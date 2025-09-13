@@ -141,7 +141,7 @@ namespace MagicVilla_API.Controllers {
                 Sqft = villa.Sqft,
                 ImageUrl = villa.ImageUrl
             };
-            // ################################################################################ just to chek the push
+            // ##################################################### just to chek the push
             // apply patch to DTO and validate
             patchDto.ApplyTo(villaDto, ModelState);
             if (!ModelState.IsValid) return BadRequest(ModelState);
